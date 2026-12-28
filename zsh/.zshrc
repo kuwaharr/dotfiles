@@ -16,6 +16,9 @@ bindkey '^R' history-incremental-search-backward
 # Completion
 autoload -Uz compinit && compinit
 
+# Aliases
+alias cw='cd ~/Workspace'
+
 # Prompt
 eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/config.omp.json)"
 
