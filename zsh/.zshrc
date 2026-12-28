@@ -1,6 +1,9 @@
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 
+# Local Binaries
+export PATH="$HOME/.local/bin:$PATH"
+
 # History
 HISTSIZE=50000
 SAVEHIST=50000
