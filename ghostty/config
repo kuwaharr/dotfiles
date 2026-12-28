@@ -11,3 +11,27 @@ window-padding-y = 5
 
 # Cursor
 cursor-style-blink = false
+
+# Tabs
+macos-titlebar-style = tabs
+keybind = alt+n=next_tab
+keybind = alt+p=previous_tab
+
+# Splits
+keybind = ctrl+alt+h=new_split:left
+keybind = ctrl+alt+j=new_split:down
+keybind = ctrl+alt+k=new_split:up
+keybind = ctrl+alt+l=new_split:right
+
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:down
+keybind = alt+k=goto_split:up
+keybind = alt+l=goto_split:right
+
+keybind = alt+shift+h=resize_split:left,30
+keybind = alt+shift+j=resize_split:down,30
+keybind = alt+shift+k=resize_split:up,30
+keybind = alt+shift+l=resize_split:right,30
+
+keybind = ctrl+alt+z=toggle_split_zoom
+keybind = ctrl+alt+w=close_surface
