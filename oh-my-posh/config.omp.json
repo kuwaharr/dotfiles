@@ -1,0 +1,70 @@
+{
+    "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+    "palette": {
+        "fg": "#DCD7BA",
+        "muted": "#727169",
+        "blue": "#7E9CD8",
+        "green": "#98BB6C",
+        "red": "#E82424",
+        "purple": "#957FB8"
+    },
+    "blocks": [
+        {
+            "type": "prompt",
+            "alignment": "left",
+            "segments": [
+                {
+                    "type": "path",
+                    "style": "plain",
+                    "foreground": "p:fg",
+                    "options": {
+                        "style": "letter",
+                        "folder_separator_template": "{{ if eq .OS \"windows\" }}\\{{ else }}/{{ end }}"
+                    },
+                    "template": "{{ if .Segments.Contains \"Git\" }}{{ $git := .Segments.Git }}{{ $relative := replace \"\\\\\" \"/\" $git.RelativeDir }}{{ $git.RepoName }}{{ if $relative }}{{ $parts := splitList \"/\" $relative }}{{ range (initial $parts) }}{{ if eq $.OS \"windows\" }}\\{{ else }}/{{ end }}{{ substr 0 1 . }}{{ end }}{{ if eq $.OS \"windows\" }}\\{{ else }}/{{ end }}{{ last $parts }}{{ end }}{{ else }}{{ .Path }}{{ end }}"
+                },
+                {
+                    "type": "git",
+                    "style": "plain",
+                    "foreground": "p:blue",
+                    "options": {
+                        "branch_icon": ""
+                    },
+                    "template": " {{ .HEAD }}"
+                },
+                {
+                    "type": "python",
+                    "style": "plain",
+                    "foreground": "p:green",
+                    "options": {
+                        "display_mode": "environment",
+                        "fetch_version": false,
+                        "fetch_virtual_env": true
+                    },
+                    "template": " py"
+                },
+                {
+                    "type": "status",
+                    "style": "plain",
+                    "foreground": "p:red",
+                    "template": " !"
+                }
+            ]
+        },
+        {
+            "type": "prompt",
+            "alignment": "left",
+            "newline": true,
+            "segments": [
+                {
+                    "type": "text",
+                    "style": "plain",
+                    "foreground": "p:purple",
+                    "template": "❯ "
+                }
+            ]
+        }
+    ],
+    "pwd": "osc7",
+    "version": 4
+}

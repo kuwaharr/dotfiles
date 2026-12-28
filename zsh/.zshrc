@@ -1,0 +1,23 @@
+# Homebrew
+eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+
+# History
+HISTSIZE=50000
+SAVEHIST=50000
+setopt share_history hist_ignore_all_dups
+
+# Editor and Key Bindings
+export EDITOR=nvim
+bindkey -v
+KEYTIMEOUT=1
+bindkey '^?' backward-delete-char
+bindkey '^R' history-incremental-search-backward
+
+# Completion
+autoload -Uz compinit && compinit
+
+# Prompt
+eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/config.omp.json)"
+
+# Syntax Highlighting
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
