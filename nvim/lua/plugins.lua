@@ -106,10 +106,10 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 -- Tree-sitter parsers and highlighting
 -- markdown and markdown_inline are used by render-markdown.nvim
-require("nvim-treesitter").install({ "python", "cpp", "markdown", "markdown_inline" })
+require("nvim-treesitter").install({ "python", "cpp", "typescript", "tsx", "markdown", "markdown_inline" })
 
 vim.api.nvim_create_autocmd("FileType", {
-    pattern = { "python", "c", "cpp" },
+    pattern = { "python", "c", "cpp", "typescript", "typescriptreact" },
     callback = function(args)
         -- Show the file first, because loading highlight queries can take a while (e.g. C++)
         vim.schedule(function()
