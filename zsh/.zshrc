@@ -14,7 +14,9 @@ export EDITOR=nvim
 bindkey -v
 KEYTIMEOUT=1
 bindkey '^?' backward-delete-char
-bindkey '^R' history-incremental-search-backward
+
+# fzf (Ctrl-R: history, Ctrl-T: files, Alt-C: cd)
+source /opt/homebrew/opt/fzf/shell/key-bindings.zsh
 
 # Completion
 autoload -Uz compinit && compinit
