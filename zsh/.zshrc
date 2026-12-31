@@ -21,6 +21,7 @@ autoload -Uz compinit && compinit
 
 # Aliases
 alias cw='cd ~/Workspace'
+alias ll='ls -la'
 
 # Prompt
 eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/config.omp.json)"
