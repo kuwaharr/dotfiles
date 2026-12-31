@@ -16,8 +16,8 @@ cursor-style-blink = false
 
 # Tabs
 macos-titlebar-style = tabs
-keybind = alt+n=next_tab
-keybind = alt+p=previous_tab
+keybind = ctrl+shift+n=next_tab
+keybind = ctrl+shift+p=previous_tab
 
 # Splits
 keybind = ctrl+alt+h=new_split:left
